@@ -57,10 +57,20 @@
   <h2>Analytics and crash reports (Google Firebase)</h2>
   <p>We use Google Firebase, provided by Google:</p>
   <ul>
-    <li><strong>Firebase Analytics</strong> receives only three events from the Game: the first launch after install, each app start, and each ad impression with its ad revenue. Firebase also records device and app information and an app instance ID. The Game passes your consent choices to Firebase (Google Consent Mode).</li>
+    <li><strong>Firebase Analytics</strong> receives only three events from the Game: the first launch after install, each app start, and each ad impression with its ad revenue. Firebase also records some events by itself, such as sessions and screen views, together with device and app information, an app instance ID and, where your settings and consent allow it, your advertising ID. The Game passes your consent choices to Firebase (Google Consent Mode).</li>
     <li><strong>Firebase Crashlytics</strong> receives crash and error reports (device model, operating system, app version and the state of the app at the time of the error) so we can fix problems.</li>
     <li><strong>Firebase Remote Config</strong> downloads game settings from Google’s servers so we can adjust the Game without an update.</li>
   </ul>
+
+  <h2>Google Analytics advertising features and Google Ads</h2>
+  <p>Firebase Analytics is part of Google Analytics. We link it to our Google Ads account to measure the ads we run for the Game and to choose who sees them. We use these Google Analytics advertising features:</p>
+  <ul>
+    <li><strong>Conversions.</strong> Google Ads receives first launches, sessions and ad impressions with their revenue, so that we can see which of our ads work.</li>
+    <li><strong>Audiences (remarketing).</strong> Lists of the Game’s players may be shared with Google Ads and used to show our ads to these or similar people, or to leave them out.</li>
+    <li><strong>Google signals.</strong> If you are signed in to a Google account and have ads personalization turned on there, Google may link your use of the Game with that account. We see only combined reports, for example on age groups and interests, never who you are.</li>
+  </ul>
+  <p>For this, identifiers created by the Game’s analytics (the app instance ID) are used together with Google’s and your device’s identifiers (such as the advertising ID).</p>
+  <p>You can opt out at any time: turn off personalized ads in your Google account at <a href="https://myadcenter.google.com/">myadcenter.google.com</a>, or delete your advertising ID in Android Settings → Privacy → Ads. In the EEA, UK and Switzerland, this data is used for ads only if you allow it in the consent form; in US states with privacy laws, the opt-out in the Game’s notice applies.</p>
 
   <h2>Install and ad revenue measurement (Tenjin)</h2>
   <p>We use Tenjin to measure how many people install the Game, from which advertising campaigns, and how much ad revenue the Game earns. The Tenjin SDK collects the advertising ID, App Set ID, Google Play install referrer, IP address and device information, and the Game sends it the revenue of each ad impression. Tenjin may pass install and revenue results to the ad networks we use to promote the Game. In the EEA, UK and Switzerland, Tenjin starts only if you allow storage and measurement in the consent form; elsewhere it starts when the Game opens.</p>
@@ -78,7 +88,7 @@
   <h2>What we do not do</h2>
   <ul>
     <li>We do not use the Facebook / Meta SDK.</li>
-    <li>We do not send your gameplay events to Google Ads or to ad networks. Ad networks receive data only through their own SDKs described above and through Tenjin’s install and revenue results.</li>
+    <li>We do not send your gameplay events (levels, boosters, coins and the like) to Google Ads or to ad networks. They receive data only through their own SDKs, the Google Analytics link and Tenjin’s install and revenue results, all described above.</li>
     <li>We do not sell your personal information for money.</li>
   </ul>
 
